@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffe766, #ff8c42);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 2.5em;
+    font-weight: 900;
+    color: #2e2e2e;
+}
+
+.logo span {
+    color: #007a3d;
+}
+
+
+.hero-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    max-width: 450px;
+}
+
+.buttons button {
+    padding: 12px 25px;
+    font-size: 1.2em;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s;
+    border: none;
+}
+
+.start-btn {
+    background: #007a3d;
+    color: white;
+}
+
+.start-btn:hover {
+    background: #00994f;
+}
+
+.login-btn {
+    background: white;
+    color: #007a3d;
+    border: 2px solid #007a3d;
+}
+
+.login-btn:hover {
+    background: #007a3d;
+    color: white;
+}
+
+.hero-image img {
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.25);
+}
+
+
+
+.topics-menu {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.topic-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.topic-card:hover {
+    transform: translateY(-5px);
+    background: #eaffea;
+}
+
+.topic-card h3 {
+    margin-bottom: 10px;
+    color: #007a3d;
+    font-size: 1.4em;
+}
+
+.topic-preview {
+    margin-top: 12px;
+    background: #f3fff3;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 0.9em;
+    text-align: left;
+    color: #007a3d;
+}
+
+.topic-preview span {
+    display: block;
+    padding: 2px 0;
+}
+
+
+
+.levels-menu {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.levels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.level-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.level-card:hover {
+    transform: translateY(-4px);
+    background: #e3ffe3;
+}
+
+
+.lesson {
+    text-align: center;
+    max-width: 450px;
+    margin: auto;
+    padding: 40px;
+    background: rgba(255,255,255,0.35);
+    border-radius: 20px;
+    margin-top: 50px;
+}
+
+.lesson input {
+    width: 200px;
+    padding: 10px;
+    font-size: 1.2em;
+    margin: 10px 0;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #aaa;
+}
+
+.lesson button {
+    background: #007a3d;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+
+button {
+    border: none;
+    font-size: 1.1em;
+}
+
+button:hover {
+    background: #00a14f;
+}
+
+
+
+.task-list {
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+.task-item {
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+}
